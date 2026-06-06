@@ -21,6 +21,7 @@ cs-fundamentals/
 ├── operation-system/     # Hệ điều hành (Nền tảng OS)
 ├── programming/          # Lập trình cơ bản (Tư duy, Khái niệm dịch/thực thi)
 └── testing/              # Kiểm thử phần mềm (Quy trình test)
+└── web-development/      # Phát triển Web và tư duy Frontend
 ```
 
 ---
